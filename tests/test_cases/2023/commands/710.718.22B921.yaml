@@ -1,0 +1,22 @@
+command_id: 710.718.22B921
+test_cases:
+- expected_values:
+    MGGT_GWM_ODO: 116470
+  response: |-
+    718100962B92101C6F6
+    7182101C6B0AAAAAAAA
+- expected_values:
+    MGGT_GWM_ODO: 117026
+  response: |-
+    718100962B92101C922
+    7182101C908AAAAAAAA
+- expected_values:
+    MGGT_GWM_ODO: 117028
+  response: |-
+    718100962B92101C924
+    7182101C908AAAAAAAA
+- expected_values:
+    MGGT_GWM_ODO: 117075
+  response: |-
+    718100962B92101C953
+    7182101C908AAAAAAAA
