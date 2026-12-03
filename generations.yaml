@@ -1,0 +1,9 @@
+generations:
+  - name: "First Generation"
+    start_year: 2015
+    end_year: 2019
+    description: "The first MG GT, a compact sedan built by SAIC and sold mainly in China and the Middle East."
+  - name: "Second Generation"
+    start_year: 2020
+    end_year: null
+    description: "The second MG GT, the sedan sibling of the second-generation MG5, with gasoline engines and a CVT or dual-clutch transmission."
